@@ -7,7 +7,7 @@
   * Code snippet of Ultra Sonic Senor is modified.
   * Wrong message bug fix.
 
-version 0.1.8 (13/Nov/2014)
+version 0.1.8 (13/Nov/2014) : initial release
 
   * Auto-completion of arduino functions/constants/class, user variables/constants/functions/class instances.
   * Automatic recognition of connected Arduino Board.
