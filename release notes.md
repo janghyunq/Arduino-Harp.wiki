@@ -1,3 +1,11 @@
+###version 0.2.1 (12/Jan/2015)
+
+  * When build, user library folder ( {My Document}\Arudino\libraries ) is included.
+  * Add downloaded library (Zipped) file to the user library folder menu is added.
+  * After adding the new library, examples included also shown in 'Examples' menu if any.
+  * Examples in the standard libraries are shown in 'Examples' menu.
+  * New code snippets for debouncing are included.
+
 ###version 0.1.9 (23/Nov/2014)
 
   * Tab size option added. ( Tool > Options )
