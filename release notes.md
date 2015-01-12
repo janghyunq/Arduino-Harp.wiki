@@ -4,7 +4,7 @@
   * Add downloaded library (Zipped) file to the user library folder menu is added.
   * After adding the new library, examples included also shown in 'Examples' menu if any.
   * Examples in the standard libraries are shown in 'Examples' menu.
-  * New code snippets for debouncing are included.
+  * New code snippets for debouncing are added.
 
 ###version 0.1.9 (23/Nov/2014)
 
